@@ -2,3 +2,38 @@ All features can be divided into two categories:
 
 1. _Raw_ _features_ - the features which are available in a dataset;
 2. _Easy_ _features_ - the features which are calculated from the raw features;
+
+For _Stack_ _Overflow_ we extracted the following features:
+
+1. The total number of questions asked by a user;
+2. The total number of answers given by a user;
+3. The total number of user's profile views by other users;
+4. The number of user's answers accepted by others;
+5. The reputation of the user;
+6. The number of times a user was upvoted by others;
+7. The number of times a user was downvoted by others;
+8. The location of a user;
+9. User's latitude;
+10. User's longitude;
+11. User's time zone;
+12. The number of days a user has been registered;
+13. The average answering time for user's questions
+14. A vector with _12_ entries: each entry is the number of posts for each month in last year;
+15. A vector with _24_ entries: each entry is the average number of posts for each hour;
+16. The number of questions asked by a user during a time interval (last week);
+17. The number of answers given by a user during a time interval (last week);
+18. The length of the question title in chars;
+19. The length of the question body in chars;
+20. The number of 'wh' words in the title;
+21. The number of 'wh' words in the body;
+22. The number of active verbs in the question title;
+23. The number of active verbs in the question body;
+24. The number of times a user mentioned himself or themselves (for example, 'we', 'me', 'I' etc.);
+25. The number of _url_ links in the body;
+26. The number of images in the body;
+27. The total number of times a question was viewed;
+28. The number of tags a question was tagged with;
+29. The popularity of the tags a question is tagged with;
+30. The number of popular tags a question is tagged with;
+31. The 'togetherness' if tags a question is tagged with;
+32. The number of comments for a question during a time interval (last day).
