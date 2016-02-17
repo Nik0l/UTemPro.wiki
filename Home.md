@@ -2,7 +2,7 @@ This wiki will describe in details how to make an accurate and time efficient pr
 
 1. [Introduction](https://github.com/Nik0l/UTemPr/wiki/Introduction)
 
-2. Feature selection and extraction
+2. [Feature selection and extraction](https://github.com/Nik0l/UTemPr/wiki/Features)
 
 3. Feature engineering
 
