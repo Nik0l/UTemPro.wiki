@@ -13,5 +13,8 @@ After all [32 features](https://github.com/Nik0l/UTemPr/wiki/Features) were extr
    - DBN
    - kNN
    - LR
-3. Performing _batch/online_ learning.
+3. Varying learning modes:
+   - online
+   - mini-batch
+   - full batch
 
