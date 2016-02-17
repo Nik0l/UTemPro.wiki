@@ -1,1 +1,1 @@
-footer
+the set of features can be extended.
