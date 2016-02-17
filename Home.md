@@ -8,4 +8,4 @@ This wiki will describe in details how to make an accurate and time efficient pr
 
 4. [Prediction](https://github.com/Nik0l/UTemPr/wiki/Prediction)
 
-5. Interpreting the results
+5. [Interpreting the results](https://github.com/Nik0l/UTemPr/wiki/Interpreting-Results)
