@@ -1,0 +1,11 @@
+This wiki will describe in details how to make an accurate and time efficient prediction of human behavior on the web.
+
+1) Introduction
+
+2) Feature selection and extraction
+
+3) Feature engineering
+
+4) Prediction - choosing ML algorithms
+
+5) Interpreting the results
