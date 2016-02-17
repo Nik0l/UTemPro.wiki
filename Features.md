@@ -9,7 +9,7 @@ For _Stack_ _Overflow_ we extracted the following features:
 2. The total number of answers given by a user;
 3. The total number of user's profile views by other users; (Users -> Views)
 4. The number of user's answers accepted by others;
-5. The reputation of the user;
+5. The reputation of the user; (User -> Reputation)
 6. The number of times a user was upvoted by others; (Users -> UpVotes)
 7. The number of times a user was downvoted by others; (Users -> DownVotes)
 8. The location of a user;
