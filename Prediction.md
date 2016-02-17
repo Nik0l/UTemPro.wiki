@@ -19,3 +19,4 @@ After all [32 features](https://github.com/Nik0l/UTemPr/wiki/Features) were extr
    - mini-batch
    - full batch
 
+[Home](https://github.com/Nik0l/UTemPr/wiki)
