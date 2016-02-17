@@ -6,6 +6,6 @@ This wiki will describe in details how to make an accurate and time efficient pr
 
 3. Feature engineering
 
-4. Prediction - choosing ML algorithms
+4. [Prediction](https://github.com/Nik0l/UTemPr/wiki/Prediction)
 
 5. Interpreting the results
