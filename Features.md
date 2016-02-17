@@ -7,16 +7,16 @@ For _Stack_ _Overflow_ we extracted the following features:
 
 1. The total number of questions asked by a user;
 2. The total number of answers given by a user;
-3. The total number of user's profile views by other users;
+3. The total number of user's profile views by other users; (Users -> Views)
 4. The number of user's answers accepted by others;
 5. The reputation of the user;
-6. The number of times a user was upvoted by others;
-7. The number of times a user was downvoted by others;
+6. The number of times a user was upvoted by others; (Users -> UpVotes)
+7. The number of times a user was downvoted by others; (Users -> DownVotes)
 8. The location of a user;
 9. User's latitude;
 10. User's longitude;
 11. User's time zone;
-12. The number of days a user has been registered;
+12. The number of days a user has been registered; (Users -> CreationDate)
 13. The average answering time for user's questions
 14. A vector with _12_ entries: each entry is the number of posts for each month in last year;
 15. A vector with _24_ entries: each entry is the average number of posts for each hour;
