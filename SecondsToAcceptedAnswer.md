@@ -10,3 +10,5 @@ This is the feature we used for prediction. We formulated the prediction task as
      TIME_CL = 1
  else 
      TIME_CL = 0`
+
+Then we used the first [32 features]() to predict the label _TIME_CL_
