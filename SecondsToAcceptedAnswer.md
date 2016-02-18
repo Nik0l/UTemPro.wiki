@@ -11,4 +11,4 @@ This is the feature we used for prediction. We formulated the prediction task as
  else 
      TIME_CL = 0`
 
-Then we used the first [32 features]() to predict the label _TIME_CL_
+Then we used the first [32 features](https://github.com/Nik0l/UTemPr/wiki/Features-for-Experiment) to predict the label _TIME_CL_
