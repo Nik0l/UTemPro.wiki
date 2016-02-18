@@ -8,4 +8,4 @@ This wiki will describe in details how to make an accurate and time efficient pr
 
 4. [Interpreting the results](https://github.com/Nik0l/UTemPr/wiki/Interpreting-Results)
 
-5. [Step-by-step instruction to repeat the Experiments]((https://github.com/Nik0l/UTemPr/wiki/Instruction))
+5. [Step-by-step instruction to repeat the Experiments](https://github.com/Nik0l/UTemPr/wiki/Instruction)
