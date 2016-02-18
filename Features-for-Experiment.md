@@ -15,17 +15,17 @@ For our experiments we extracted the following features from _Stack_ _Overflow_:
 13. **TIME_ANS_AV**: The average answering time for user's questions
 14. [**P_U_MONTH**](https://github.com/Nik0l/UTemPr/wiki/P_U_MONTH): A vector with _12_ entries: each entry is the number of posts for each month in last year;
 15. [**P_U_HOUR**](https://github.com/Nik0l/UTemPr/wiki/P_U_HOUR): A vector with _24_ entries: each entry is the average number of posts for each hour;
-16. **Q_LAST_WEEK**: The number of questions asked by a user during a time interval (last week);
-17. **Q_LAST_MONTH**: The number of answers given by a user during a time interval (last week);
-18. **TITLE_LENGTH**: The length of the question title in chars;
-19. **BODY_LENGTH**: The length of the question body in chars;
-20. **WH_TITLE**: The number of 'wh' words in the title;
-21. **WH_BODY**: The number of 'wh' words in the body;
-22. **VERBS_TITLE**: The number of active verbs in the question title;
-23. **VERBS_BODY**: The number of active verbs in the question body;
-24. **SELF_REF_BODY**: The number of times a user mentioned himself or themselves (for example, 'we', 'me', 'I' etc.);
-25. **URL_BODY**: The number of _url_ links in the body;
-26. **IMG_BODY**: The number of images in the body;
+16. [**Q_LAST_WEEK**](https://github.com/Nik0l/UTemPr/wiki/Q_LAST_WEEK): The number of questions asked by a user during a time interval (last week);
+17. [**Q_LAST_MONTH**](https://github.com/Nik0l/UTemPr/wiki/Q_LAST_MONTH): The number of answers given by a user during a time interval (last week);
+18. [**TITLE_LENGTH**](https://github.com/Nik0l/UTemPr/wiki/TITLE_LENGTH): The length of the question title in chars;
+19. [**BODY_LENGTH**](https://github.com/Nik0l/UTemPr/wiki/BODY_LENGTH): The length of the question body in chars;
+20. [**WH_TITLE**](https://github.com/Nik0l/UTemPr/wiki/WH_TITLE): The number of 'wh' words in the title;
+21. [**WH_BODY**](https://github.com/Nik0l/UTemPr/wiki/WH_BODY): The number of 'wh' words in the body;
+22. [**VERBS_TITLE**](https://github.com/Nik0l/UTemPr/wiki/VERBS_TITLE): The number of active verbs in the question title;
+23. [**VERBS_BODY**](https://github.com/Nik0l/UTemPr/wiki/VERBS_BODY): The number of active verbs in the question body;
+24. [**SELF_REF_BODY**](https://github.com/Nik0l/UTemPr/wiki/SELF_REF_BODY): The number of times a user mentioned himself or themselves (for example, 'we', 'me', 'I' etc.);
+25. [**URL_BODY**](https://github.com/Nik0l/UTemPr/wiki/URL_BODY): The number of _url_ links in the body;
+26. [**IMG_BODY**](https://github.com/Nik0l/UTemPr/wiki/IMG_BODY): The number of images in the body;
 27. **Q_VIEWS**: The total number of times a question was viewed;
 28. **NUM_TAGS**: The number of tags a question was tagged with;
 29. **TAG_POPULARITY_AV**: The popularity of the tags a question is tagged with;
