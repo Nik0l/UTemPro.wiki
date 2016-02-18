@@ -26,8 +26,8 @@ For _Stack_ _Overflow_ we extracted the following features:
 19. **BODY_LENGTH**: The length of the question body in chars;
 20. **WH_TITLE**: The number of 'wh' words in the title;
 21. **WH_BODY**: The number of 'wh' words in the body;
-22. The number of active verbs in the question title;
-23. The number of active verbs in the question body;
+22. **VERBS_TITLE**: The number of active verbs in the question title;
+23. **VERBS_BODY**: The number of active verbs in the question body;
 24. **SELF_REF_BODY**: The number of times a user mentioned himself or themselves (for example, 'we', 'me', 'I' etc.);
 25. **URL_BODY**: The number of _url_ links in the body;
 26. **IMG_BODY**: The number of images in the body;
