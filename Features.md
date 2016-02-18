@@ -32,7 +32,7 @@ For _Stack_ _Overflow_ we extracted the following features:
 25. **URL_BODY**: The number of _url_ links in the body;
 26. **IMG_BODY**: The number of images in the body;
 27. **Q_VIEWS**: The total number of times a question was viewed;
-28. The number of tags a question was tagged with;
+28. **NUM_TAGS**: The number of tags a question was tagged with;
 29. **TAG_POPULARITY_AV**: The popularity of the tags a question is tagged with;
 30. **NUM_POP_TAGS**: The number of popular tags a question is tagged with;
 31. **TAG_SPECIFICITY**: The 'togetherness' if tags a question is tagged with;
