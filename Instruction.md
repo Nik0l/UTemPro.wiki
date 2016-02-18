@@ -1,5 +1,5 @@
 1. [Download](https://archive.org/details/stackexchange) _xml_ files from _Stack_ _Overflow_ website;
-2. Create sqlite database by running a importDB.py script;
+2. Create sqlite database by running all import*.py scripts;
 3. Extract 'Easy' features by running the script QueryDB.py;
 4. Extract 'Hard' features by running the script FeatureExctractor.py;
 5. Merge all the features - run the script MergeFeatures.py
