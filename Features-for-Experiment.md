@@ -30,7 +30,7 @@ For our experiments we extracted the following features from _Stack_ _Overflow_:
 28. **NUM_TAGS**: The number of tags a question was tagged with;
 29. **TAG_POPULARITY_AV**: The popularity of the tags a question is tagged with;
 30. **NUM_POP_TAGS**: The number of popular tags a question is tagged with;
-31. **TAG_SPECIFICITY**: The 'togetherness' if tags a question is tagged with;
+31. **TAG_SPECIFICITY**: The 'togetherness' of tags a question is tagged with;
 32. **P_NUM_LAST_DAY**: The number of comments for a question during a time interval (last day).
 
 [Home](https://github.com/Nik0l/UTemPr/wiki)
