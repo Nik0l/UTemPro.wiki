@@ -6,6 +6,6 @@
 
 Now you have a csv file for running machine learning experiments - the file _DataML.csv_
 
-6. Run machinelearning.py
+6. Run machinelearning.py in /ML
 
 The results are saved to the folder _Results_
