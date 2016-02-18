@@ -4,4 +4,9 @@ We calculated this feature for every question with at least one accepted answer.
 
 `SecondsToAcceptedAnswer = a.DateCreated - q.DateCreated (in seconds)`
 
-The number of seconds passed since a question was asked to the moment when the first accepted answer was received. This is the feature we used for prediction.
+This is the feature we used for prediction. We formulated the prediction task as a binary classification task. We transformed the column with _SecondsToAcceptedAnswer_ to a column with a binary label for the prediction _TIME_CL_ = {0, 1}:
+
+`if (SecondsToAcceptedAnswer > T_MEDIAN) 
+     TIME_CL = 1
+ else 
+     TIME_CL = 0`
