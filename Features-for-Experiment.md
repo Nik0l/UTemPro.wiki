@@ -6,13 +6,13 @@ For our experiments we extracted the following features from _Stack_ _Overflow_:
 4. **U_A_ACCEPTED_BY_OTHERS**: The number of user's answers accepted by others;
 5. **U_REPUTATION**: The reputation of the user; (User -> Reputation)
 6. **U_UPVOTES**: The number of times a user was upvoted by others; (Users -> UpVotes)
-7. **U_DOWNVOTES**: The number of times a user was downvoted by others; (Users -> DownVotes)
-8. **LOCATION**: The location of a user;
-9. **LAT**: User's latitude;
-10. **LON**: User's longitude;
-11. **TIME_ZONE**: User's time zone;
-12. **DAYS_ON_SITE**: The number of days a user has been registered; (Users -> CreationDate)
-13. **TIME_ANS_AV**: The average answering time for user's questions
+7. [**U_DOWNVOTES**](https://github.com/Nik0l/UTemPr/wiki/U_DOWNVOTES): The number of times a user was downvoted by others; (Users -> DownVotes)
+8. [**LOCATION**](https://github.com/Nik0l/UTemPr/wiki/LOCATION): The location of a user;
+9. [**LAT**](https://github.com/Nik0l/UTemPr/wiki/LAT): User's latitude;
+10. [**LON**](https://github.com/Nik0l/UTemPr/wiki/LON): User's longitude;
+11. [**TIME_ZONE**](https://github.com/Nik0l/UTemPr/wiki/TIME_ZONE): User's time zone;
+12. [**DAYS_ON_SITE**](https://github.com/Nik0l/UTemPr/wiki/DAYS_ON_SITE): The number of days a user has been registered; (Users -> CreationDate)
+13. [**TIME_ANS_AV**](https://github.com/Nik0l/UTemPr/wiki/TIME_ANS_AV): The average answering time for user's questions
 14. [**P_U_MONTH**](https://github.com/Nik0l/UTemPr/wiki/P_U_MONTH): A vector with _12_ entries: each entry is the number of posts for each month in last year;
 15. [**P_U_HOUR**](https://github.com/Nik0l/UTemPr/wiki/P_U_HOUR): A vector with _24_ entries: each entry is the average number of posts for each hour;
 16. [**Q_LAST_WEEK**](https://github.com/Nik0l/UTemPr/wiki/Q_LAST_WEEK): The number of questions asked by a user during a time interval (last week);
