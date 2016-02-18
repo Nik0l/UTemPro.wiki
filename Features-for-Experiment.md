@@ -26,13 +26,13 @@ For our experiments we extracted the following features from _Stack_ _Overflow_:
 24. [**SELF_REF_BODY**](https://github.com/Nik0l/UTemPr/wiki/SELF_REF_BODY): The number of times a user mentioned himself or themselves (for example, 'we', 'me', 'I' etc.);
 25. [**URL_BODY**](https://github.com/Nik0l/UTemPr/wiki/URL_BODY): The number of _url_ links in the body;
 26. [**IMG_BODY**](https://github.com/Nik0l/UTemPr/wiki/IMG_BODY): The number of images in the body;
-27. **Q_VIEWS**: The total number of times a question was viewed;
-28. **NUM_TAGS**: The number of tags a question was tagged with;
-29. **TAG_POPULARITY_AV**: The popularity of the tags a question is tagged with;
-30. **NUM_POP_TAGS**: The number of popular tags a question is tagged with;
-31. **TAG_SPECIFICITY**: The 'togetherness' of tags a question is tagged with;
-32. **P_NUM_LAST_DAY**: The number of comments for a question during a time interval (last day).
+27. [**Q_VIEWS**](https://github.com/Nik0l/UTemPr/wiki/Q_VIEWS): The total number of times a question was viewed;
+28. [**NUM_TAGS**](https://github.com/Nik0l/UTemPr/wiki/NUM_TAGS): The number of tags a question was tagged with;
+29. [**TAG_POPULARITY_AV**](https://github.com/Nik0l/UTemPr/wiki/TAG_POPULARITY_AV): The popularity of the tags a question is tagged with;
+30. [**NUM_POP_TAGS**](https://github.com/Nik0l/UTemPr/wiki/NUM_POP_TAGS): The number of popular tags a question is tagged with;
+31. [**TAG_SPECIFICITY**](https://github.com/Nik0l/UTemPr/wiki/TAG_SPECIFICITY): The 'togetherness' of tags a question is tagged with;
+32. [**P_NUM_LAST_DAY**](https://github.com/Nik0l/UTemPr/wiki/P_NUM_LAST_DAY): The number of comments for a question during a time interval (last day).
 
-33. *SecondsToAcceptedAnswer**: The number of seconds passed since a question was asked to the moment when the first accepted answer was received. This is the feature we used for prediction.
+33. [**SecondsToAcceptedAnswer**](https://github.com/Nik0l/UTemPr/wiki/SecondsToAcceptedAnswer): The number of seconds passed since a question was asked to the moment when the first accepted answer was received. This is the feature we used for prediction.
 
 [Home](https://github.com/Nik0l/UTemPr/wiki)
