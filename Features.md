@@ -5,17 +5,17 @@ All features can be divided into two categories:
 
 For _Stack_ _Overflow_ we extracted the following features:
 
-1. The total number of questions asked by a user;
-2. The total number of answers given by a user;
-3. The total number of user's profile views by other users; (Users -> Views)
-4. The number of user's answers accepted by others;
-5. The reputation of the user; (User -> Reputation)
-6. The number of times a user was upvoted by others; (Users -> UpVotes)
-7. The number of times a user was downvoted by others; (Users -> DownVotes)
-8. The location of a user;
-9. User's latitude;
-10. User's longitude;
-11. User's time zone;
+1. **U_QUESTIONS**: The total number of questions asked by a user;
+2. **U_ANSWERS**: The total number of answers given by a user;
+3. **U_VIEWS**: The total number of user's profile views by other users; (Users -> Views)
+4. **U_A_ACCEPTED_BY_OTHERS**: The number of user's answers accepted by others;
+5. **U_REPUTATION**: The reputation of the user; (User -> Reputation)
+6. **U_UPVOTES**: The number of times a user was upvoted by others; (Users -> UpVotes)
+7. **U_DOWNVOTES**: The number of times a user was downvoted by others; (Users -> DownVotes)
+8. **LOCATION**: The location of a user;
+9. **LAT**: User's latitude;
+10. **LON**: User's longitude;
+11. **TIME_ZONE**: User's time zone;
 12. The number of days a user has been registered; (Users -> CreationDate)
 13. The average answering time for user's questions
 14. A vector with _12_ entries: each entry is the number of posts for each month in last year;
