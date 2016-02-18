@@ -1,1 +1,11 @@
 1. [Download](https://archive.org/details/stackexchange) _xml_ files from _Stack_ _Overflow_ website;
+2. Create sqlite database by running a importDB.py script;
+3. Extract 'Easy' features by running the script QAqueryDB.py;
+4. Extract 'Hard' features by running the script FeatureExctractor.py;
+5. Merge all the features - run the script MergeFeatures.py
+
+Now you have a csv file for running machine learning experiments - the file _DataML.csv_
+
+6. Run machinelearning.py
+
+The results are saved to the folder _Results_
