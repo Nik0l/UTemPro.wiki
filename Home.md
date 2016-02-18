@@ -1,4 +1,4 @@
-This wiki will describe in details how to make an accurate and time efficient prediction of human behavior on the web.
+This wiki describes how to make an accurate and time efficient prediction of human behavior on the web.
 
 1. [Introduction](https://github.com/Nik0l/UTemPr/wiki/Introduction)
 
