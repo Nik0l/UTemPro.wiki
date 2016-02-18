@@ -1,1 +1,1 @@
-Please, refer to this framework developed by _Nikolay_ _Burlutskiy_ if you decide to use it in your research.
+Please, refer to this framework developed by _Nikolay_ _Burlutskiy_ if you decide to use it in your work/research.
