@@ -28,14 +28,14 @@ For _Stack_ _Overflow_ we extracted the following features:
 21. **WH_BODY**: The number of 'wh' words in the body;
 22. The number of active verbs in the question title;
 23. The number of active verbs in the question body;
-24. The number of times a user mentioned himself or themselves (for example, 'we', 'me', 'I' etc.);
-25. The number of _url_ links in the body;
-26. The number of images in the body;
-27. The total number of times a question was viewed;
+24. **SELF_REF_BODY**: The number of times a user mentioned himself or themselves (for example, 'we', 'me', 'I' etc.);
+25. **URL_BODY**: The number of _url_ links in the body;
+26. **IMG_BODY**: The number of images in the body;
+27. **Q_VIEWS**: The total number of times a question was viewed;
 28. The number of tags a question was tagged with;
-29. The popularity of the tags a question is tagged with;
-30. The number of popular tags a question is tagged with;
-31. The 'togetherness' if tags a question is tagged with;
-32. The number of comments for a question during a time interval (last day).
+29. **TAG_POPULARITY_AV**: The popularity of the tags a question is tagged with;
+30. **NUM_POP_TAGS**: The number of popular tags a question is tagged with;
+31. **TAG_SPECIFICITY**: The 'togetherness' if tags a question is tagged with;
+32. **P_NUM_LAST_DAY**: The number of comments for a question during a time interval (last day).
 
 [Home](https://github.com/Nik0l/UTemPr/wiki)
