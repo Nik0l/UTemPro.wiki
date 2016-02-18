@@ -4,7 +4,7 @@ ExtractUserFeatures(c)
 
 - Extract features 1, 2, 3
 
-Also, this function extracts USERS_AV_ANS_TIME which later on is transformed to a binary label {0,1}:
+Also, this function extracts USERS_AV_ANS_TIME which is transformed to a binary label {0,1}:
 
 '0' is assigned to USERS_AV_ANS_TIME < TIME_MEDIAN
 
