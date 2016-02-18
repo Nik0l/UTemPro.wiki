@@ -1,11 +1,11 @@
 For our experiments we extracted the following features from _Stack_ _Overflow_:
 
-1. **U_QUESTIONS**: The total number of questions asked by a user;
-2. **U_ANSWERS**: The total number of answers given by a user;
-3. **U_VIEWS**: The total number of user's profile views by other users; (Users -> Views)
-4. **U_A_ACCEPTED_BY_OTHERS**: The number of user's answers accepted by others;
-5. **U_REPUTATION**: The reputation of the user; (User -> Reputation)
-6. **U_UPVOTES**: The number of times a user was upvoted by others; (Users -> UpVotes)
+1. [**U_QUESTIONS**](https://github.com/Nik0l/UTemPr/wiki/U_QUESTIONS): The total number of questions asked by a user;
+2. [**U_ANSWERS**](https://github.com/Nik0l/UTemPr/wiki/U_ANSWERS): The total number of answers given by a user;
+3. [**U_VIEWS**](https://github.com/Nik0l/UTemPr/wiki/U_VIEWS): The total number of user's profile views by other users; (Users -> Views)
+4. [**U_A_ACCEPTED_BY_OTHERS**](https://github.com/Nik0l/UTemPr/wiki/U_A_ACCEPTED_BY_OTHERS): The number of user's answers accepted by others;
+5. [**U_REPUTATION**](https://github.com/Nik0l/UTemPr/wiki/U_REPUTATION): The reputation of the user; (User -> Reputation)
+6. [**U_UPVOTES**](https://github.com/Nik0l/UTemPr/wiki/U_UPVOTES): The number of times a user was upvoted by others; (Users -> UpVotes)
 7. [**U_DOWNVOTES**](https://github.com/Nik0l/UTemPr/wiki/U_DOWNVOTES): The number of times a user was downvoted by others; (Users -> DownVotes)
 8. [**LOCATION**](https://github.com/Nik0l/UTemPr/wiki/LOCATION): The location of a user;
 9. [**LAT**](https://github.com/Nik0l/UTemPr/wiki/LAT): User's latitude;
