@@ -1,9 +1,4 @@
-All features can be divided into two categories:
-
-1. _Raw_ _features_ - the features which are available in a dataset;
-2. _Easy_ _features_ - the features which are calculated from the raw features;
-
-For _Stack_ _Overflow_ we extracted the following features:
+For our experiments we extracted the following features from _Stack_ _Overflow_:
 
 1. **U_QUESTIONS**: The total number of questions asked by a user;
 2. **U_ANSWERS**: The total number of answers given by a user;
