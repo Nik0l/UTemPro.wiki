@@ -33,4 +33,6 @@ For our experiments we extracted the following features from _Stack_ _Overflow_:
 31. **TAG_SPECIFICITY**: The 'togetherness' of tags a question is tagged with;
 32. **P_NUM_LAST_DAY**: The number of comments for a question during a time interval (last day).
 
+33. *SecondsToAcceptedAnswer**: The number of seconds passed since a question was asked to the moment when the first accepted answer was received. This is the feature we used for prediction.
+
 [Home](https://github.com/Nik0l/UTemPr/wiki)
