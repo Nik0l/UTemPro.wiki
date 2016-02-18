@@ -9,3 +9,5 @@ For example, if a user asked only three questions:
 Then this feature will be of the form:
 
 [1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0]
+
+[Back to features](https://github.com/Nik0l/UTemPr/wiki/Features-for-Experiment)
