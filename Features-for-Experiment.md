@@ -16,7 +16,7 @@ For our experiments we extracted the following features from _Stack_ _Overflow_:
 14. [**P_U_MONTH**](https://github.com/Nik0l/UTemPr/wiki/P_U_MONTH): A vector with _12_ entries: each entry is the number of posts for each month in last year;
 15. [**P_U_HOUR**](https://github.com/Nik0l/UTemPr/wiki/P_U_HOUR): A vector with _24_ entries: each entry is the average number of posts for each hour;
 16. [**Q_LAST_WEEK**](https://github.com/Nik0l/UTemPr/wiki/Q_LAST_WEEK): The number of questions asked by a user during a time interval (last week);
-17. [**Q_LAST_MONTH**](https://github.com/Nik0l/UTemPr/wiki/Q_LAST_MONTH): The number of answers given by a user during a time interval (last week);
+17. [**A_LAST_MONTH**](https://github.com/Nik0l/UTemPr/wiki/A_LAST_MONTH): The number of answers given by a user during a time interval (last week);
 18. [**TITLE_LENGTH**](https://github.com/Nik0l/UTemPr/wiki/TITLE_LENGTH): The length of the question title in chars;
 19. [**BODY_LENGTH**](https://github.com/Nik0l/UTemPr/wiki/BODY_LENGTH): The length of the question body in chars;
 20. [**WH_TITLE**](https://github.com/Nik0l/UTemPr/wiki/WH_TITLE): The number of 'wh' words in the title;
