@@ -1,16 +1,14 @@
 ### For Paper Reviewers
 
-1. [Introduction](https://github.com/Nik0l/UTemPr/wiki/Introduction)
+- [Features for Experiment](https://github.com/Nik0l/UTemPr/wiki/Features-for-Experiment)
 
-2. [Features for Experiment](https://github.com/Nik0l/UTemPr/wiki/Features-for-Experiment)
+- [Prediction](https://github.com/Nik0l/UTemPr/wiki/Prediction)
 
-3. [Prediction](https://github.com/Nik0l/UTemPr/wiki/Prediction)
-
-4. [Interpreting the results](https://github.com/Nik0l/UTemPr/wiki/Interpreting-Results)
-
-5. [Step-by-step instruction to repeat the Experiments](https://github.com/Nik0l/UTemPr/wiki/Instruction)
+- [Step-by-step instruction to repeat the Experiments](https://github.com/Nik0l/UTemPr/wiki/Instruction)
 
 ### Reference
 
+- [Introduction](https://github.com/Nik0l/UTemPr/wiki/Introduction)
 - Cookbook
+- [Interpreting the results](https://github.com/Nik0l/UTemPr/wiki/Interpreting-Results)
 - API
