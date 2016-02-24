@@ -1,4 +1,4 @@
-This wiki describes how to make an accurate and time efficient prediction of human behavior on the web.
+### For Paper Reviewers
 
 1. [Introduction](https://github.com/Nik0l/UTemPr/wiki/Introduction)
 
@@ -9,3 +9,8 @@ This wiki describes how to make an accurate and time efficient prediction of hum
 4. [Interpreting the results](https://github.com/Nik0l/UTemPr/wiki/Interpreting-Results)
 
 5. [Step-by-step instruction to repeat the Experiments](https://github.com/Nik0l/UTemPr/wiki/Instruction)
+
+### Reference
+
+- Cookbook
+- API
