@@ -1,6 +1,6 @@
 Type: Float
 
-``TAG_SPECIFICITY = (prob_x * prob_y) / prob_xy``
+``TAG_SPECIFICITY =  prob_xy / (prob_x * prob_y)``
 
 Where ``prob_x`` is the probability of a tag _x_ to appear in the questions.
 
