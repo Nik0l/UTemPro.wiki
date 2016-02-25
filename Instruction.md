@@ -4,6 +4,8 @@
 4. Extract 'Hard' features by running the script FeatureExtractor.py;
 5. Merge all the features - run the script MergeFeatures.py
 
+Since the steps 1-5 take long time, we uploaded the file which is the result of these steps to [dataML.csv]().
+
 Now you have a csv file for running machine learning experiments - the file _DataML.csv_
 
 6. Run machinelearning.py in /ML
