@@ -1,7 +1,7 @@
 In our experiment, we extracted [32 features](https://github.com/Nik0l/UTemPro/wiki/Features-for-Experiment) from Stack Overflow data dumb. We estimated the time complexity of these features as well as empirically measured the time required to extract these features. Then, we sorted the features into four groups:
 
-- raw light features, 
-- easy light features, 
+- raw light (User) features, 
+- easy light (NLP) features, 
 - hard light spatio-temporal (ST) features,
 - hard light tag (TAG) features
 
