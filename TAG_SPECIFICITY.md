@@ -2,7 +2,7 @@ Type: Float
 
 ``TAG_SPECIFICITY =  prob_xy / (prob_x * prob_y)``
 
-Where ``prob_x`` is the probability of a tag _x_ to appear in the questions.
+Where ``prob_x``, ``prob_y``, and ``prob_xy`` are the probabilities of tag _x_, _y_, and both the tags _x_ and _y_ to appear in the questions. These probabilities were calculated as follows:
 
 ``prob_x = num_occ_x / total_tags``
 
