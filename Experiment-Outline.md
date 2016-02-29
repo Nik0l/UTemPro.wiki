@@ -10,3 +10,5 @@ Next, we ran three offline and four online learning algorithms in order to build
 We measured the training time of the models for all the three offline and four online learning algorithms. We used different sets of the features in order to estimate how each set contributes to the accuracy of the prediction.
 
 As a result, we discussed how the features and the machine learning set-up influenced the efficiency of the prediction.
+
+[Back]()
