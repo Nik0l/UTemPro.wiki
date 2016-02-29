@@ -1,4 +1,4 @@
-The `Easy' features are extracted by running the method ``ExtractUserFeatures(c)`` where ``c`` is the connector to a sqlite database.
+The 'Easy' features are extracted by running the method ``ExtractUserFeatures(c)`` where ``c`` is the connector to a sqlite database.
 
 This method extracts features from the database one by one ans then saves them to csv files. For example, for the number of questions per user:
 ```
