@@ -14,6 +14,6 @@ Finally, the data is normalized:
 
 ``df_norm = normalize(df)``
 
-The result of the last step - the DataFrame ``df_norm'' is saved to a csv and then used for predictions.
+The result of the last step - the DataFrame ``df_norm`` is saved to a csv and then used for predictions.
 
 [Back]()
