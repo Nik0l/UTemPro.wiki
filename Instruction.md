@@ -10,6 +10,4 @@ Now you have a csv file for running machine learning experiments - the file _Dat
 
 6. Run ``ExperimentPaper.py`` in /ML
 
-``dfres = runExpNtimes(df, feature_sets, classifiers, repetitions=10)``
-
 The results are saved to files "results1.csv" and "results2.csv" in the same folder (/ML).
