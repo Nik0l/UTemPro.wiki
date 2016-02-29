@@ -2,7 +2,7 @@
 2. Create sqlite database by running all import*.py scripts in /db;
 3. Extract 'Easy' features by running the script QueryDB.py;
 4. Extract 'Hard' features by running the script FeatureExtractor.py;
-5. Merge all the features - run the script MergeFeatures.py
+5. Merge all the features and normalize the data - run the script MergeFeatures.py
 
 Since the steps 1-5 take long time, we uploaded the file which is the result of these steps to [dataML.csv]().
 
