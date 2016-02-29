@@ -8,6 +8,8 @@ Since the steps 1-5 take long time, we uploaded the file which is the result of 
 
 Now you have a csv file for running machine learning experiments - the file _DataML.csv_
 
-6. Run machinelearning.py in /ML
+6. Run ExperimentPaper.py in /ML
 
-The results are saved to the folder _Results_
+``dfres = runExpNtimes(df, feature_sets, classifiers, repetitions=10)``
+
+The results are saved to files "results1.csv" and "results2.csv" in the same folder (/ML).
