@@ -2,12 +2,11 @@ After all [32 features](https://github.com/Nik0l/UTemPr/wiki/Features-for-Experi
 
 1. Varying features:
 
-   - User features: 1-7,12,27
-   - NLP features: 18-26
-   - Spatio-temporal (ST) features: 8,9,10,11,13,14,15,16,17,32
-   - Tag (TAG) features: 28,29,30,31
+   - 'Raw and easy light' (RL) features: user features 1-7,12,27, NLP features 18-26, and the feature 28.
+   - Spatio-temporal (ST) features: 8-11,13-17,32.
+   - Tag (TAG) features: 29,30,31.
 
-These features were combined into a variable ``feature_sets = ['RL', 'NOTAGS', 'NOSTEMP', 'all']``
+These features are represented as a variable ``feature_sets = ['RL', 'NOTAGS', 'NOSTEMP', 'all']`` where 'RL' are the features 1-7, 12, 27 and 18-26. 'NOTAGS' - all features except 29-31. 'NOSTEMP' - all features except 8-11, 13-17, 32.
 
 2. Varying _ML_ algorithms: 
    - SVM
@@ -15,6 +14,11 @@ These features were combined into a variable ``feature_sets = ['RL', 'NOTAGS', '
    - DBN
    - kNN
    - LR
+
+``classifiers = dict(
+    online=onlineML.getOnlineClassifiers(),
+    offline=offlineML.getOfflineClassifiers(df.shape[1])
+)``
 
 3. Varying learning modes:
    - online
