@@ -1,4 +1,4 @@
-After all [32 features](https://github.com/Nik0l/UTemPr/wiki/Features-for-Experiment) were extracted, we performed several experiments:
+After all [32 features](https://github.com/Nik0l/UTemPr/wiki/Features-for-Experiment) were extracted, we performed several experiments (see ``ExperimentPaper.py``):
 
 # Varying features:
 
