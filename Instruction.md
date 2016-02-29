@@ -8,7 +8,7 @@ Since the steps 1-5 take long time, we uploaded the file which is the result of 
 
 Now you have a csv file for running machine learning experiments - the file _DataML.csv_
 
-6. Run ExperimentPaper.py in /ML
+6. Run ``ExperimentPaper.py`` in /ML
 
 ``dfres = runExpNtimes(df, feature_sets, classifiers, repetitions=10)``
 
