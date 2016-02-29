@@ -11,4 +11,4 @@ We measured the training time of the models for all the three offline and four o
 
 As a result, we discussed how the features and the machine learning set-up influenced the efficiency of the prediction.
 
-[Back](https://github.com/Nik0l/UTemPro/wiki)
+[Home](https://github.com/Nik0l/UTemPro/wiki)
