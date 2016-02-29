@@ -2,7 +2,7 @@
 2. Create sqlite database by running all import*.py scripts in /db;
 3. Extract ['Easy' features](https://github.com/Nik0l/UTemPro/wiki/Easy-Features) by running the script QueryDB.py;
 4. Extract ['Hard' features](https://github.com/Nik0l/UTemPro/wiki/Hard-Features) by running the script FeatureExtractor.py;
-5. Merge all the features and normalize the data - run the script MergeFeatures.py
+5. [Merge all the features and normalize the data](https://github.com/Nik0l/UTemPro/wiki/Merge) - run the script MergeFeatures.py
 
 Now you have a csv file for running machine learning experiments - the file _normMLa.csv_
 
