@@ -4,7 +4,7 @@
 4. Extract 'Hard' features by running the script FeatureExtractor.py;
 5. Merge all the features and normalize the data - run the script MergeFeatures.py
 
-Now you have a csv file for running machine learning experiments - the file _DataMLa.csv_
+Now you have a csv file for running machine learning experiments - the file _normMLa.csv_
 
 6. Run ``ExperimentPaper.py`` in /ML
 
