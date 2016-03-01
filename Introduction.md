@@ -4,7 +4,7 @@ As an example, we used _Stack_ _Overflow_ dataset to show how to extract and des
 
 There is a step-by-step [instruction](https://github.com/Nik0l/UTemPr/wiki/Instruction) how to extract the features and then run machine learning experiments.
 
-## Basic Concept
+## Basic Concepts
 
 This framework considers a scenario when a user has large datasets for analysis. The workflow of working with these datasets is as follows:
 
