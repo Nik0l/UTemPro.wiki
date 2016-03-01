@@ -1,3 +1,5 @@
+Type: a vector of 12 Integers
+
 A vector with 12 entries: each entry is the average number of posts for each month;
 
 For example, if a user asked only three questions:
