@@ -1,6 +1,6 @@
 Type: Integer
 
-
+The number of questions asked by a user last week.
 
 Example: 
 ````
