@@ -4,7 +4,7 @@ As an example, we used _Stack_ _Overflow_ dataset to show how to extract and des
 
 There is a step-by-step [instruction](https://github.com/Nik0l/UTemPr/wiki/Instruction) how to extract the features and then run machine learning experiments.
 
-# Basic Concept
+## Basic Concept
 - place your data in a database (for example, an SQL-friendly database)
 - extract some data from your SQL database into a csv table
 - perform simple data analysis using SQL queries
