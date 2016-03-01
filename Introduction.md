@@ -12,7 +12,7 @@ This framework considers a scenario when a user has large datasets for analysis.
 - Perform simple data analysis using SQL queries
 - For complex data analysis:
    *  Extract some data from your SQL database into a csv table
-   *  Use python libraries such as numpy, pandas, and others for complex analysis of these extracted csv tables
+   *  Use python libraries such as numpy, pandas, and other for complex analysis of these extracted csv tables
 
 In cases when you have billions of rows then first step will be to write and run an optimized SQL query other the database. Then one can extract some data (for example, millions of rows) from the SQL database into a csv file fairly quickly. Finally, use Python flexibility and agility for the analysis of the extracted data.
 
