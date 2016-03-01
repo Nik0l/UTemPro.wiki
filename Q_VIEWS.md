@@ -1,5 +1,5 @@
 Type: Integer
 
-The number of times a question was viewed by the users.
+The number of times a question was viewed by other users.
 
-[Back to Features]()
+[Back to features](https://github.com/Nik0l/UTemPr/wiki/Features-for-Experiment)
