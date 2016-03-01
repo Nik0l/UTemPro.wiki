@@ -1,3 +1,5 @@
+Type: a vector of 24 integers
+
 A vector with 24 entries: each entry is the average number of posts for each hour;
 
 For example, if a user asked only three questions:
