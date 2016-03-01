@@ -1,3 +1,5 @@
 Type: Integer
 
-The number of answers given by a user last month
+The number of answers given by a user last week.
+
+[Back]()
