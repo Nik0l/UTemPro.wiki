@@ -4,4 +4,12 @@ As an example, we used _Stack_ _Overflow_ dataset to show how to extract and des
 
 There is a step-by-step [instruction](https://github.com/Nik0l/UTemPr/wiki/Instruction) how to extract the features and then run machine learning experiments.
 
+# Basic Concept
+- place your data in a database (for example, an SQL-friendly database)
+- extract some data from your SQL database into a csv table
+- perform simple data analysis using SQL queries
+- for complex data analysis use pandas and other python libraries over the extracted csv tables
+
+In cases when you have billions of rows then first step will be to write and run an optimized SQL query other the database. Then one can extract some data (for example, millions of rows) from the SQL database into a csv file fairly quickly. Finally, use Python flexibility and agility for the analysis of the extracted data.
+
 [Home](https://github.com/Nik0l/UTemPr/wiki)
