@@ -8,7 +8,7 @@
 
    3c. [Merges all the features and normalizes the data](https://github.com/Nik0l/UTemPro/wiki/Merge) - the methods ``mergeAll()`` and ``normalize()``;
 
-   3d. Performs online and offline predictions.
+   3d. Performs online and offline predictions [``run_ML()``](https://github.com/Nik0l/UTemPro/wiki/Prediction).
 
 The results are saved to files "results_algorithms.csv" and "results_features.csv" in the folder (/results).
 
