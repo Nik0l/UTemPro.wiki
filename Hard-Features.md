@@ -1,9 +1,3 @@
-Extracting 'hard' features involves extracting the following features:
+Extracting 'hard' features is done by running the method ``extractHardFeatures()``.
 
--   ``ExtractTagFeatures()``
-
--   ``ExtractLocations()``
-
--   ``ExtractUserTimeIntervalFeatures(year, month, day)``
-
--   ``ExtractUserActivityFeatures()``
+[Back](https://github.com/Nik0l/UTemPro/wiki/Instruction)
