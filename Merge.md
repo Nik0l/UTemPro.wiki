@@ -16,4 +16,4 @@ Finally, the data is normalized:
 
 The result of the last step - the DataFrame ``df_norm`` is saved to a csv and then used for predictions.
 
-[Back]()
+[Back](https://github.com/Nik0l/UTemPro/wiki/Instruction)
