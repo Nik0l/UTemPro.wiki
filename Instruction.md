@@ -1,6 +1,6 @@
 1. [Download](https://archive.org/details/stackexchange) _xml_ files from _Stack_ _Overflow_ website;
 2. Create sqlite database by running all import*.py scripts in /db;
-3. Run ``ExperimentPaper.py script in /ML folder. This script does the following:
+3. Run ``ExperimentPaper.py`` script in /ML folder. This script does the following:
 
    3a. Extracts ['Easy' features](https://github.com/Nik0l/UTemPro/wiki/Easy-Features) by running the method ``extractEasyFeatures()`` in the method ``extractForML()``;
 
