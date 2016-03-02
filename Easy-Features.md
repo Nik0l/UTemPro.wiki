@@ -8,4 +8,4 @@ quest_per_user.to_csv(DIR + 'quest_per_user.csv', index=False)
 ...
 ````
 
-[Back]()
+[Back](https://github.com/Nik0l/UTemPro/wiki/Instruction)
