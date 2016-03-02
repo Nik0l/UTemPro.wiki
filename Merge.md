@@ -1,6 +1,6 @@
 Before merging all the features, a label for prediction is created:
 
-``CreateTimeLabels()``
+``createTimeLabels()``
 
 Then merging the features is done using `pandas` - features, stored in csv files, are imported into _DataFrames_ and then merged into one csv file:
 
